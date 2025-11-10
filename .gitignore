@@ -1,0 +1,26 @@
+# Compiled object files
+*.o
+*.obj
+
+# Compiled binary/executable
+CatchIt
+*.exe
+*.out
+*.app
+
+# Debug files
+*.log
+*.dSYM/
+*.pdb
+*.idb
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Mac OS files
+.DS_Store
+
+# Windows files
+Thumbs.db
